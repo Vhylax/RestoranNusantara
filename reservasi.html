@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>Reservasi</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<h2 align="center"style="color:plum">📋 Reservasi Restoran</h2>
+
+<h3 style="color:plum">Pilih Menu Terlebih Dahulu</h3>
+<h3 align="center"style="color:plum">Makanan</h3>
+<div class="menu-grid" id="makanan"></div>
+
+<h3 align="center"style="color:plum">Minuman</h3>
+<div class="menu-grid" id="minuman"></div>
+
+<h3 align="center"style="color:plum">Dessert</h3>
+<div class="menu-grid" id="dessert"></div>
+
+<hr style="margin: 40px 0; border: none; border-top: 2px solid #ddd;">
+
+<h2 align="center"style="color:plum">📋 Form Reservasi</h2>
+
+<form id="reservasiForm">
+  <input type="text" id="nama" placeholder="Nama Pelanggan" required>
+  <input type="tel" id="kontak" placeholder="Nomor Kontak" required>
+  <input type="date" id="tanggal" required>
+  <input type="time" id="jam" required>
+  <input type="number" id="orang" placeholder="Jumlah Orang" required>
+
+  <button type="submit">Kirim Reservasi</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
